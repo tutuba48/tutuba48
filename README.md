@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Arthur 👋</h1>
 
 <p align="center">
-  Computer Science student · Full-Stack Developer · Moving to the Netherlands in 2026
+  Computer Science student · Junior Developer · Moving to the Netherlands in 2026
 </p>
 
 <p align="center">
