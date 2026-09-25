@@ -1,49 +1,30 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00599C,100:1B1F24&height=180&section=header&text=Arthur%20Dacorregio&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=C%20Programmer%20%C2%B7%20Applied%20Computer%20Science%20%40%20Saxion&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D1117,60:1E1B2E,100:2E1065&height=200&section=header&text=Arthur%20Dacorregio&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=C%20Programmer%20%C2%B7%20Applied%20Computer%20Science%20%40%20Saxion&descAlignY=62&descSize=17" width="100%"/>
 
 <p align="center">
-  <a href="https://github.com/tutuba48">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00599C&center=true&vCenter=true&width=520&lines=%23include+%3Cstdio.h%3E;malloc()+%E2%86%92+use+%E2%86%92+free();Pointers%2C+memory+%26+data+structures;Based+in+Enschede%2C+NL+%F0%9F%87%B3%F0%9F%87%B1" alt="Typing SVG"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=520&lines=%23include+%3Cstdio.h%3E;malloc()+%E2%86%92+use+%E2%86%92+free();Pointers%2C+memory+%26+data+structures;Based+in+Enschede%2C+NL+%F0%9F%87%B3%F0%9F%87%B1" alt="Typing SVG"/>
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/📍_Enschede,_NL-21262D?style=for-the-badge" alt="Enschede, NL"/>
+  <img src="https://img.shields.io/badge/🎓_Saxion_University-21262D?style=for-the-badge" alt="Saxion University"/>
+  <img src="https://img.shields.io/badge/💼_Open_to_internships-21262D?style=for-the-badge" alt="Open to internships"/>
   <a href="https://www.linkedin.com/in/arthur-dacorregio-silva-0931a2207">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-21262D?style=for-the-badge&logo=linkedin&logoColor=A78BFA" alt="LinkedIn"/>
   </a>
 </p>
 
 ---
 
-## `$ cat about_me.c`
+## 👨‍💻 About Me
 
-```c
-#include <stdio.h>
+Hi! I'm **Arthur**, a Brazilian 🇧🇷 developer now living in **Enschede, Netherlands** 🇳🇱.
 
-typedef struct {
-    const char *name;
-    const char *location;
-    const char *study;
-    const char *learning;
-    const char *focus[4];
-    const char *languages[3];
-    const char *looking_for;
-} Developer;
+I'm studying **Applied Computer Science** at **Saxion University of Applied Sciences**, and right now I'm all-in on **C**: learning how things really work under the hood, from pointers and memory management to data structures and algorithms.
 
-int main(void) {
-    Developer arthur = {
-        .name        = "Arthur Dacorregio Silva",
-        .location    = "Enschede, Netherlands 🇳🇱  (from Brazil 🇧🇷)",
-        .study       = "B.Sc. Applied Computer Science @ Saxion University of Applied Sciences",
-        .learning    = "C Programming — Duke University (Coursera)",
-        .focus       = { "pointers", "memory management", "data structures", "algorithms" },
-        .languages   = { "Portuguese (native)", "English (C1)", "Dutch (just getting started)" },
-        .looking_for = "Internships & junior developer roles in the EU",
-    };
-
-    printf("Hi, I'm %s 👋\n", arthur.name);
-    return 0;
-}
-```
+- 🔭 Currently taking **Duke University's C programming course** on Coursera
+- 🌱 Focused on **pointers, memory management, data structures & algorithms**
+- 💼 Looking for **internships and junior developer roles in the EU**
+- 🗣️ Portuguese (native) · English (C1) · Dutch (just getting started)
 
 ---
 
@@ -54,10 +35,10 @@ int main(void) {
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/Ubuntu%20(WSL)-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu (WSL)"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/C-21262D?style=for-the-badge&logo=c&logoColor=A78BFA" alt="C"/>
+  <img src="https://img.shields.io/badge/Ubuntu_(WSL)-21262D?style=for-the-badge&logo=ubuntu&logoColor=A78BFA" alt="Ubuntu (WSL)"/>
+  <img src="https://img.shields.io/badge/Git-21262D?style=for-the-badge&logo=git&logoColor=A78BFA" alt="Git"/>
+  <img src="https://img.shields.io/badge/VS_Code-21262D?style=for-the-badge&logo=visualstudiocode&logoColor=A78BFA" alt="VS Code"/>
 </p>
 
 ---
@@ -66,8 +47,6 @@ int main(void) {
 
 | Project | Stack | Description |
 |---|---|---|
-| [a3algoritmos](https://github.com/tutuba48/a3algoritmos) | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | Desktop CRUD system with stock tracking, alerts and reporting — academic project at UNISUL (Brazil) |
+| [a3algoritmos](https://github.com/tutuba48/a3algoritmos) | ![Java](https://img.shields.io/badge/Java-21262D?style=flat-square&logo=openjdk&logoColor=A78BFA) | Desktop CRUD system with stock tracking, alerts and reporting — academic project at UNISUL (Brazil) |
 
 > 🚧 More C projects coming soon.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B1F24,100:00599C&height=100&section=footer" width="100%"/>
